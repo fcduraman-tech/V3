@@ -1,0 +1,140 @@
+:root{--rojo:#d50f25;--negro:#000;--blanco:#fff;--gris:#ececec}
+*{box-sizing:border-box;margin:0}
+body{font-family:Barlow,sans-serif;background:var(--blanco);color:var(--negro);min-height:100vh;display:flex;flex-direction:column}
+h1,h2,.club,.bloque strong{font-family:'Barlow Condensed',sans-serif;font-weight:800;line-height:1}
+.barra{background:var(--negro);color:var(--blanco);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:0 4vw;border-bottom:6px solid var(--rojo)}
+.club{display:flex;gap:10px;align-items:center;color:inherit;text-decoration:none;font-size:1.6rem;padding:12px 0}
+.club img{height:36px}
+nav{display:flex;overflow-x:auto;max-width:100%}
+nav a{color:var(--blanco);text-decoration:none;padding:18px 12px;white-space:nowrap;font-weight:600}
+nav a:hover,nav a[aria-current]{background:var(--rojo)}
+a:focus-visible,input:focus-visible{outline:3px solid var(--rojo);outline-offset:2px}
+main{flex:1;width:100%;max-width:1150px;margin:auto;padding:32px 4vw}
+.cabecera{border-left:14px solid var(--rojo);padding-left:16px;margin-bottom:28px}
+.cabecera h1{font-size:clamp(2.4rem,7vw,4rem)}
+.portada{background:linear-gradient(112deg,var(--negro) 55%,var(--rojo) 55% 75%,var(--blanco) 75% 80%,var(--negro) 80%);color:var(--blanco);padding:56px 28px;margin-bottom:24px}
+.portada h1{font-size:clamp(4rem,15vw,9rem);line-height:.85}
+.portada p{max-width:20ch;margin-top:16px;font-size:1.2rem}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.bloque{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:150px;padding:20px;border:3px solid var(--negro);color:var(--negro);text-decoration:none}
+.bloque strong{font-size:2.2rem}
+.bloque:hover{background:var(--negro);color:var(--blanco)}
+.bloque.destacado{background:var(--rojo);border-color:var(--rojo);color:var(--blanco)}
+.bloque.destacado:hover{background:var(--negro)}
+.leyenda{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:16px}
+.tabla_scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums}
+th{background:var(--negro);color:var(--blanco);padding:12px 10px;white-space:nowrap}
+td{padding:11px 10px;border-bottom:1px solid #ccc;white-space:nowrap}
+tbody tr:nth-child(even){background:var(--gris)}
+td.primer_lugar{background:var(--rojo);color:var(--blanco);font-weight:600}
+.input-buscador{width:100%;padding:14px;font:inherit;border:3px solid var(--negro);margin-bottom:20px}
+.lista-jugadores{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.lista-jugadores>*{border:2px solid var(--negro);border-top:8px solid var(--rojo);padding:16px;color:var(--negro);text-decoration:none}
+.lista-jugadores img{max-width:100%}
+.perfil{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;align-items:start}
+.ficha{background:var(--negro);color:var(--blanco);border-bottom:12px solid var(--rojo);padding:28px;text-align:center}
+.avatar-jugador{max-width:200px;width:100%}
+.ficha h1{font-size:3rem;margin:12px 0}
+.dato{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ccc}
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.cifras .dato{flex-direction:column-reverse;align-items:center;background:var(--rojo);color:var(--blanco);border:0}
+.cifras strong{font-size:2.4rem}
+h2{margin:28px 0 8px;font-size:1.8rem}
+footer{background:var(--negro);color:var(--blanco);text-align:center;padding:20px}
+.tarjeta-jugador{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.tarjeta-jugador:hover{background:var(--negro);color:var(--blanco)}
+.info-basica{display:flex;align-items:center;gap:12px}
+.inicial-avatar{width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--rojo);color:var(--blanco);font:800 1.5rem 'Barlow Condensed',sans-serif}
+.datos-texto{display:flex;flex-direction:column}
+.nombre-lista{font-weight:600;font-size:1.1rem}
+.flecha-ver{color:var(--rojo);font-size:1.4rem}
+
+/* Negro predominante */
+body{background:var(--negro);color:var(--blanco)}
+.bloque,.lista-jugadores>*{border-color:#333;color:var(--blanco)}
+.bloque:hover,.tarjeta-jugador:hover,.bloque.destacado:hover{background:var(--negro);border-color:var(--rojo);color:var(--blanco)}
+.lista-jugadores>*{border-top-color:var(--rojo)}
+th{background:var(--rojo)}
+td,.dato{border-color:#2b2b2b}
+tbody tr:nth-child(even){background:#141414}
+.input-buscador{background:var(--negro);color:var(--blanco);border-color:var(--blanco)}
+.portada{position:relative;overflow:hidden;border:1px solid #333;background:linear-gradient(112deg,#000 55%,var(--rojo) 55% 75%,#fff 75% 77%,#000 77%)}
+
+/* Movimiento */
+.escudo{position:absolute;right:6%;top:22px;width:min(34%,230px);border-radius:50%;animation:flotar 4s ease-in-out infinite}
+.portada h1,.portada p{position:relative;z-index:1}
+.balon{position:absolute;bottom:6px;left:0;font-size:2rem;animation:rodar 7s linear infinite alternate}
+.bloque,.tarjeta-jugador{transition:transform .2s,border-color .2s}
+.bloque:hover,.tarjeta-jugador:hover{transform:translateY(-6px)}
+.cabecera{animation:entrar .5s ease-out}
+td.primer_lugar{animation:latido 1.8s ease-in-out infinite}
+@keyframes flotar{50%{transform:translateY(-14px)}}
+@keyframes rodar{to{left:calc(100% - 2.2rem);transform:rotate(1080deg)}}
+@keyframes entrar{from{transform:translateX(-30px);opacity:0}}
+@keyframes latido{50%{background:#7a0815}}
+@media(max-width:600px){.escudo{width:110px;top:12px;right:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Fotos de jugadores */
+.inicial-avatar{position:relative;overflow:hidden;width:60px;height:60px}
+.inicial-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.avatar-jugador{width:200px;height:200px;object-fit:cover;border-radius:50%;border:4px solid var(--rojo)}
+
+/* Panel de posición */
+.posicion{display:flex;justify-content:space-between;gap:16px;background:#1c1c1c;border-radius:12px;padding:20px;margin-top:20px}
+.posicion h2{margin:0 0 20px;font-size:1.5rem}
+.posicion h3{font-size:1.05rem;margin:14px 0 4px}
+.posicion .tenue{color:#999}
+.cancha{position:relative;flex:none;width:min(170px,48%);aspect-ratio:17/23;background:#303030;border-radius:6px;overflow:hidden}
+.cancha i{position:absolute;border:2px solid #4a4a4a}
+.medio{left:0;right:0;top:50%;border-width:2px 0 0!important}
+.medio::after{content:"";position:absolute;left:50%;top:0;width:44px;height:44px;border:2px solid #4a4a4a;border-radius:50%;transform:translate(-50%,-50%)}
+.area{left:18%;right:18%;height:20%}
+.arriba{top:-2px}.abajo{bottom:-2px}
+.marca{position:absolute;transform:translate(-50%,-50%);min-width:40px;padding:4px 8px;border-radius:20px;background:#777;color:#fff;text-align:center;font-size:.8rem;font-weight:600}
+.marca.primaria{background:var(--rojo)}
+
+/* Columnas ordenables */
+td.primer_lugar{background:var(--rojo);color:var(--blanco)}
+th button{font:inherit;font-weight:700;color:inherit;background:none;border:0;cursor:pointer;width:100%}
+th button::after{content:" ↕";opacity:.5}
+th[aria-sort=ascending] button::after{content:" ▲";opacity:1}
+th[aria-sort=descending] button::after{content:" ▼";opacity:1}
+th button:focus-visible{outline:2px solid var(--blanco)}
+
+/* Partidos 2027 */
+.perfil>section:nth-child(3){grid-column:1/-1;min-width:0}
+select,.editor input,.editor button{font:inherit;background:#1c1c1c;color:#fff;border:1px solid #555;border-radius:4px;padding:6px 8px}
+#selector{max-width:100%;margin-bottom:12px}
+.editor button{cursor:pointer}
+.marcador{display:flex;justify-content:center;gap:20px;align-items:center;background:#242424;padding:14px;font-size:1.3rem;text-align:center}
+.marcador em{font:800 2rem 'Barlow Condensed',sans-serif;background:var(--rojo);padding:2px 14px;white-space:nowrap}
+.campo{position:relative;min-width:860px;height:580px;background:linear-gradient(90deg,transparent calc(50% - 1px),#444 0 calc(50% + 1px),transparent 0),#1c1c1c}
+.campo::before{content:"";position:absolute;left:calc(50% - 75px);top:calc(50% - 75px);width:150px;height:150px;border:2px solid #444;border-radius:50%}
+.jug{position:absolute;transform:translate(-50%,-50%);width:88px;text-align:center;font-size:.85rem;line-height:1.15}
+.cara{position:relative;width:46px;height:46px;margin:auto;border-radius:50%;overflow:hidden;background:var(--rojo);display:grid;place-items:center;font-weight:600}
+.cara img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nota{display:inline-block;padding:0 7px;border-radius:10px;color:#000;font-size:.8rem}
+.jug .nota{position:absolute;top:-7px;left:54px}
+.verde{background:#2ecc71}.azul{background:#1e9bff}.naranja{background:#ff9838}
+.cambio{position:absolute;top:-8px;right:56px;white-space:nowrap;color:#ff6b6b}
+.iconos{display:block;min-height:1em;font-size:.7rem}
+.editor{margin-top:24px}.editor summary{cursor:pointer;font-weight:600;padding:10px 0}
+.acciones{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+fieldset{border:1px solid #444;margin:14px 0;padding:12px;min-width:0}
+.editor input[type=number]{width:64px}.edicion input[type=text]{width:130px}.edicion td{padding:4px}
+.res{display:inline-block;width:22px;border-radius:4px;background:#666}.res.G{background:#1f8f4e}.res.P{background:var(--rojo)}
+
+/* Podio */
+tbody tr.top1,tbody tr.top2,tbody tr.top3{color:#111;font-weight:600}
+tbody tr.top1{background:linear-gradient(100deg,#b8860b,#ffd700,#fff3a6,#ffd700,#b8860b)}
+tbody tr.top2{background:linear-gradient(100deg,#8e939a,#d9dde2,#8e939a)}
+tbody tr.top3{background:linear-gradient(100deg,#8c5523,#d8925a,#8c5523)}
+tr.top1 td.primer_lugar,tr.top2 td,tr.top3 td{background:transparent;color:#111;animation:none}
+tr.top1 td{background:transparent;color:#111}
+tbody tr.top1{background-size:200% 100%;animation:brillo 3s linear infinite alternate}
+tr.top1 td:nth-child(2)::before,tr.top1 td:nth-child(2)::after{content:"✨";display:inline-block;margin:0 4px;animation:chispa 1.2s ease-in-out infinite}
+tr.top1 td:nth-child(2)::after{animation-delay:.6s}
+@keyframes brillo{to{background-position:100% 0}}
+@keyframes chispa{50%{opacity:.2;transform:scale(.6) rotate(25deg)}}
